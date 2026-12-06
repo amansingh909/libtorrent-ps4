@@ -139,7 +139,12 @@ every idle peer re-requests a block another peer is downloading
 
 - GMCA [#91](https://github.com/thcolin/gamepad-media-center-aggregator/pull/91) (merged): the
   zeroed-globals, static-init, frozen-timer and SIGPIPE fixes from these notes, applied to GMCA itself.
-- OpenOrbis: the toolchain and musl bugs above are reported upstream (links below once filed).
+- OpenOrbis, reported upstream:
+  - [toolchain PR: link.x drops `.data.*` sections](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/pull/292)
+  - [musl: socket constants outside `SOL_SOCKET` use Linux values](https://github.com/OpenOrbis/musl/issues/36)
+  - [musl: Linux clock ids with the kernel's FreeBSD `clock_gettime`](https://github.com/OpenOrbis/musl/issues/37)
+  - [musl: `sa_sigaction` macro, signal numbers and `stack_t`](https://github.com/OpenOrbis/musl/issues/38)
+  - [musl: `fstatat` stub breaks `lstat` and `remove_all`](https://github.com/OpenOrbis/musl/issues/39)
 
 ## License
 
