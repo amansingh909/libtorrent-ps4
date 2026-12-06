@@ -1,0 +1,5 @@
+# downloaded sources (scripts/fetch-deps.sh recreates them)
+/third_party/
+# build output
+/build/
+*.log
